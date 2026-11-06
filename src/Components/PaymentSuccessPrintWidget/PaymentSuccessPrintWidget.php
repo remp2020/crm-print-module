@@ -3,6 +3,7 @@
 namespace Crm\PrintModule\Components\PaymentSuccessPrintWidget;
 
 use Crm\ApplicationModule\Models\Widget\BaseLazyWidget;
+use Crm\ApplicationModule\Models\Widget\PublicWidget;
 use Crm\ApplicationModule\UI\Form;
 use Crm\PaymentsModule\Models\Gateways\BankTransfer;
 use Crm\PaymentsModule\Models\Payment\PaymentStatusEnum;
@@ -16,6 +17,7 @@ use Nette\Database\Table\ActiveRow;
  * and extends the success page with invoice form.
  * Any other usage ends up with Exception.
  */
+#[PublicWidget]
 class PaymentSuccessPrintWidget extends BaseLazyWidget
 {
     protected $templatePath = __DIR__ . DIRECTORY_SEPARATOR . 'payment_success_print_widget.latte';
