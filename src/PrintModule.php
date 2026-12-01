@@ -25,7 +25,6 @@ use Crm\PrintModule\Components\UserChangeAddressRequests\UserChangeAddressReques
 use Crm\PrintModule\Components\UserPrintExport\UserPrintExport;
 use Crm\PrintModule\DataProviders\CanDeleteAddressDataProvider;
 use Crm\PrintModule\DataProviders\SubscriptionTransferFormDataProvider;
-use Crm\PrintModule\DataProviders\User\AddressChangeRequestsUserDataProvider;
 use Crm\PrintModule\DataProviders\User\PrintAddressesUserDataProvider;
 use Crm\PrintModule\Events\NewPrintAddressEventHandler;
 use Crm\PrintModule\Repositories\PrintSubscriptionsRepository;
@@ -139,7 +138,6 @@ class PrintModule extends CrmModule
 
     public function registerUserData(UserDataRegistrator $dataRegistrator)
     {
-        $dataRegistrator->addUserDataProvider($this->getInstance(AddressChangeRequestsUserDataProvider::class));
         $dataRegistrator->addUserDataProvider($this->getInstance(PrintAddressesUserDataProvider::class));
     }
 

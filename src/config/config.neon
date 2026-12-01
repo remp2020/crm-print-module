@@ -36,7 +36,6 @@ services:
 	- Crm\PrintModule\Seeders\ConfigsSeeder
 	- Crm\PrintModule\Seeders\AddressTypesSeeder
 	- Crm\PrintModule\Seeders\ContentAccessSeeder
-	- Crm\PrintModule\DataProviders\User\AddressChangeRequestsUserDataProvider
 	- Crm\PrintModule\DataProviders\User\PrintAddressesUserDataProvider
 	- Crm\PrintModule\DataProviders\CanDeleteAddressDataProvider
 	- Crm\PrintModule\DataProviders\SubscriptionTransfer\AddressToTransferRetriever
